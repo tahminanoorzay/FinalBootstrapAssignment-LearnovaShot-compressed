@@ -50,3 +50,19 @@
   flex-shrink: 0;
   border-radius: 14px;
 }
+.card-texts {
+  line-height: 0.8;
+}
+.card-texts p {
+  font-size: 0.8rem;
+}
+
+.card-hover {
+  transition: all 0.3s ease-in-out;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  border: 1px solid #cfc3fa;
+  box-shadow: 0 6px 18px rgba(100, 80, 160, 0.12);
+}
