@@ -2,10 +2,11 @@
 .loginBtn:hover {
   color: #3700ff !important;
 }
-.hero-small-text {
+.small-texts-headers,
+.small-texts-cards {
   font-size: 0.7rem;
 }
-.hero-small-text::before {
+.small-texts-headers::before {
   content: "";
   display: inline-block;
   width: 25px;
