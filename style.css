@@ -23,7 +23,8 @@
 }
 
 .top-floating-card,
-.bottom-floating-card {
+.bottom-floating-card,
+.courses-floating-card {
   position: absolute;
   background-color: white;
   border-radius: 1rem;
@@ -63,4 +64,26 @@
   transform: translateY(-3px);
   border: 1px solid #cfc3fa;
   box-shadow: 0 6px 18px rgba(100, 80, 160, 0.12);
+}
+#courses-section {
+  .floating-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .floating-icon i {
+    font-size: 10px;
+  }
+}
+.courses-floating-card {
+  bottom: 3px;
+  left: 40px;
+  border-radius: 10px;
+}
+.courses-bottom-img {
+  bottom: 0;
+  right: 50px;
+  border: 8px solid white;
+  box-sizing: border-box;
+  border-bottom: none;
 }
