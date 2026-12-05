@@ -99,3 +99,20 @@
 #footer-section {
   background-color: #222e49;
 }
+
+/* About Page */
+.timeline-number {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.timeline-number::after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 40px;
+  background-color: var(--bs-primary);
+  top: 35px;
+}
