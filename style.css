@@ -2,6 +2,12 @@
 .loginBtn:hover {
   color: #3700ff !important;
 }
+.hero-btn-hover:hover {
+  background-color: black;
+}
+.hero-btn-hover a:hover {
+  color: white;
+}
 .small-texts-headers,
 .small-texts-cards {
   font-size: 0.7rem;

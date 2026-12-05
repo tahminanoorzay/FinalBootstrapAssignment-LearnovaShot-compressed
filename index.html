@@ -59,7 +59,7 @@
                 <a class="nav-link" href="#">Pricing</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">About</a>
+                <a class="nav-link" href="about.html">About</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="#footer-section">Contact</a>
@@ -103,12 +103,22 @@
             </p>
             <div>
               <button class="btn btn-sm btn-primary rounded-pill fw-bold px-4">
-                Explore courses <i class="bi bi-arrow-up-right"></i>
+                <a
+                  href="#cards-section"
+                  class="text-decoration-none text-white"
+                >
+                  Explore courses <i class="bi bi-arrow-up-right"></i>
+                </a>
               </button>
               <button
-                class="btn btn-sm btn-outline-secondary rounded-pill fw-bold px-4"
+                class="btn btn-sm btn-outline-secondary hero-btn-hover rounded-pill fw-bold px-4"
               >
-                How Learnova works
+                <a
+                  href="about.html"
+                  class="text-decoration-none text-secondary"
+                >
+                  How Learnova works</a
+                >
               </button>
             </div>
             <div class="d-flex align-items-center my-4">
@@ -658,6 +668,7 @@
                 id="email"
                 placeholder="Email address"
                 class="form-control"
+                required
               />
               <span class="bg-warning align-content-center input-group-text"
                 >Subscribe</span
