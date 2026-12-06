@@ -116,3 +116,8 @@
   background-color: var(--bs-primary);
   top: 35px;
 }
+
+/* pricing Page */
+#top-section-pricing .card2 {
+  background-color: #1b2a4d;
+}
