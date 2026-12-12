@@ -86,52 +86,369 @@
                 >
                 <i class="bi bi-arrow-up-right"></i>
               </button>
-              <button class="btn btn-sm btn-light rounded-pill fw-bold px-4">
-                <i class="bi bi-person-circle"></i>
-                <a
-                  href="getStarted.html"
-                  class="text-black text-decoration-none"
-                  >Dashboard</a
-                >
-              </button>
             </div>
           </div>
         </div>
       </div>
     </nav>
-    <div class="text-center m-4">
-      <a class="navbar-brand fw-bold" href="#"
-        ><span class="bg-primary text-white p-2 py-1 rounded-3"
-          ><i class="bi bi-layers-half"></i
-        ></span>
-        learnova</a
-      >
-    </div>
 
     <!-- Top Section -->
-    <section id="top-section-header" class="top-section-header">
+    <section
+      id="top-section-header"
+      class="top-section-header bg-light border-bottom"
+    >
       <div class="container p-md-5">
         <div class="row">
           <span class="text-uppercase fw-bold text-primary small-texts-cards">
-            LEARNER SPACE</span
+            FIND YOUR NEXT SKILL</span
           >
-          <div class="d-flex justify-content-between align-items-center">
-            <div>
-              <h1 class="fw-bold">Welcome back,</h1>
-            </div>
-            <a
-              href=""
-              class="btn btn-sm btn-outline-secondary rounded-pill fw-bold px-4 text-decoration-none"
-              ><i class="bi bi-box-arrow-right text-secondary"></i> Sign out</a
-            >
-          </div>
-          <p class="text-secondary wrap-text">
-            A little progress each day adds up.
+          <h1 class="fw-bold">Explore courses</h1>
+          <p class="text-secondary wrap-text w-50">
+            Practical learning for people who want to make progress. Find a
+            course that matches your goals.
           </p>
         </div>
       </div>
     </section>
 
+    <!-- Courses Cards section -->
+
+    <section id="cards-section">
+      <div class="container p-md-5">
+        <div class="row">
+          <div class="row my-3 g-2">
+            <div class="col-md-6">
+              <div class="input-group">
+                <span class="input-group-text"
+                  ><i class="bi bi-search"></i
+                ></span>
+                <input
+                  type="search"
+                  name="search"
+                  id="search"
+                  class="form-control"
+                  placeholder="Search by course or skill ..."
+                />
+              </div>
+            </div>
+            <div class="col-md-3">
+              <select name="topic" id="topic" class="form-select">
+                <option value="defult">All categories</option>
+                <option value="">Development</option>
+                <option value="">Business</option>
+                <option value="">Design</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <select name="topic" id="topic" class="form-select">
+                <option value="defult">Sort: Recommended</option>
+                <option value="">Name: A to Z</option>
+                <option value="">Price: Low to High</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center small">
+            <p class="small">6 learning paths available</p>
+            <a href="#" class="text-decoration-none small">Clear filters</a>
+          </div>
+          <!-- Card 1 -->
+
+          <div class="col-md-4 mb-4">
+            <div class="card rounded-4 card-hover overflow-hidden h-100">
+              <div class="position-relative">
+                <img
+                  src="/Images/complete front end development.avif"
+                  alt=""
+                  class="w-100 object-fit-cover"
+                  height="185px"
+                />
+                <span
+                  class="badge position-absolute bottom-0 start-0 m-2 p-2 text-dark rounded-pill bg-light"
+                  >Beginner</span
+                >
+              </div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <p class="badge bg-primary-subtle text-primary">
+                    Development
+                  </p>
+                  <span><i class="bi bi-star-fill text-warning"></i> 4.9</span>
+                </div>
+                <h6 class="card-title fw-bold">
+                  Complete Front-End Development
+                </h6>
+                <p class="card-text text-secondary small">
+                  Build responsive websites from the ground up using HTML CSS,
+                  JavaScript and Bootstrap, Finish with a polished portfolio
+                  project.
+                </p>
+                <span class="small"><i class="bi bi-clock"></i> 8 weeks</span>
+                <span class="small ms-3"
+                  ><i class="bi bi-play-circle"></i> 32 lessons</span
+                >
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3 pt-2 border-top"
+                >
+                  <h6>$ 89</h6>
+                  <button
+                    class="btn btn-sm btn-primary rounded-pill fw-bold px-4"
+                  >
+                    View course <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+
+          <div class="col-md-4 mb-4">
+            <div class="card rounded-4 card-hover overflow-hidden h-100">
+              <div class="position-relative">
+                <img
+                  src="/Images/Data Analytics.avif"
+                  alt=""
+                  class="w-100 object-fit-cover"
+                  height="185px"
+                />
+                <span
+                  class="badge position-absolute bottom-0 start-0 m-2 p-2 text-dark rounded-pill bg-light"
+                  >Beginner</span
+                >
+              </div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <p class="badge bg-primary-subtle text-primary">Business</p>
+                  <span><i class="bi bi-star-fill text-warning"></i> 4.8</span>
+                </div>
+                <h6 class="card-title fw-bold">
+                  Data Analytics with Excel & Power BI
+                </h6>
+                <p class="card-text text-secondary small">
+                  Learn to clean, analyze and visualize data to communicate
+                  insights with confidence.
+                </p>
+                <span class="small"><i class="bi bi-clock"></i> 6 weeks</span>
+                <span class="small ms-3"
+                  ><i class="bi bi-play-circle"></i> 26 lessons</span
+                >
+
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3 pt-2 pb-3 border-top"
+                >
+                  <h6>$ 79</h6>
+                  <button
+                    class="btn btn-sm btn-primary rounded-pill fw-bold px-4"
+                  >
+                    View course <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+
+          <div class="col-md-4 mb-4">
+            <div class="card rounded-4 card-hover overflow-hidden h-100">
+              <div class="position-relative">
+                <img
+                  src="/Images/UI & UX.avif"
+                  alt=""
+                  class="w-100 object-fit-cover"
+                  height="185px"
+                />
+                <span
+                  class="badge position-absolute bottom-0 start-0 m-2 p-2 text-dark rounded-pill bg-light"
+                  >Beginner</span
+                >
+              </div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <p class="badge bg-primary-subtle text-primary">Design</p>
+                  <span><i class="bi bi-star-fill text-warning"></i> 4.9</span>
+                </div>
+                <h6 class="card-title fw-bold">
+                  UI/UX Design: From Brief to Prototype
+                </h6>
+                <p class="card-text text-secondary small">
+                  Understand user needs, map journeys, create wireframes and
+                  build a clickable prototype.
+                </p>
+                <span class="small"><i class="bi bi-clock"></i> 7 weeks</span>
+                <span class="small ms-3"
+                  ><i class="bi bi-play-circle"></i> 30 lessons</span
+                >
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3 pt-2 border-top"
+                >
+                  <h6>$ 95</h6>
+                  <button
+                    class="btn btn-sm btn-primary rounded-pill fw-bold px-4"
+                  >
+                    View course <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+
+          <div class="col-md-4 mb-4">
+            <div class="card rounded-4 card-hover overflow-hidden h-100">
+              <div class="position-relative">
+                <img
+                  src="/Images/Digital Marketing Essentials.avif"
+                  alt=""
+                  class="w-100 object-fit-cover"
+                  height="185px"
+                />
+                <span
+                  class="badge position-absolute bottom-0 start-0 m-2 p-2 text-dark rounded-pill bg-light"
+                  >Beginner</span
+                >
+              </div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <p class="badge bg-primary-subtle text-primary">Business</p>
+                  <span><i class="bi bi-star-fill text-warning"></i> 4.7</span>
+                </div>
+                <h6 class="card-title fw-bold">Digital Marketing Essentials</h6>
+                <p class="card-text text-secondary small">
+                  Plan campaigns, understand audiences, work with analytics and
+                  improve digital performance.
+                </p>
+                <span class="small"><i class="bi bi-clock"></i> 5 weeks</span>
+                <span class="small ms-3"
+                  ><i class="bi bi-play-circle"></i> 22 lessons</span
+                >
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3 pt-2 border-top"
+                >
+                  <h6>$ 69</h6>
+                  <button
+                    class="btn btn-sm btn-primary rounded-pill fw-bold px-4"
+                  >
+                    View course <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 5 -->
+
+          <div class="col-md-4 mb-4">
+            <div class="card rounded-4 card-hover overflow-hidden h-100">
+              <div class="position-relative">
+                <img
+                  src="/Images/Python.avif"
+                  alt=""
+                  class="w-100 object-fit-cover"
+                  height="185px"
+                />
+                <span
+                  class="badge position-absolute bottom-0 start-0 m-2 p-2 text-dark rounded-pill bg-light"
+                  >Beginner</span
+                >
+              </div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <p class="badge bg-primary-subtle text-primary">
+                    Development
+                  </p>
+                  <span><i class="bi bi-star-fill text-warning"></i> 4.9</span>
+                </div>
+                <h6 class="card-title fw-bold">
+                  Python Programming Foundations
+                </h6>
+                <p class="card-text text-secondary small">
+                  Learn programming fundamentals and solve practical problems
+                  with Python.
+                </p>
+                <span class="small"><i class="bi bi-clock"></i> 8 weeks</span>
+                <span class="small ms-3"
+                  ><i class="bi bi-play-circle"></i> 34 lessons</span
+                >
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3 pt-2 border-top"
+                >
+                  <h6>$ 89</h6>
+                  <button
+                    class="btn btn-sm btn-primary rounded-pill fw-bold px-4"
+                  >
+                    View course <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 6 -->
+
+          <div class="col-md-4 mb-4">
+            <div class="card rounded-4 card-hover overflow-hidden h-100">
+              <div class="position-relative">
+                <img
+                  src="/Images/Visual Storytelling Creative Workspace.png"
+                  alt=""
+                  class="w-100 object-fit-cover"
+                  height="185px"
+                />
+                <span
+                  class="badge position-absolute bottom-0 start-0 m-2 p-2 text-dark rounded-pill bg-light"
+                  >Beginner</span
+                >
+              </div>
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <p class="badge bg-primary-subtle text-primary">Desig</p>
+                  <span><i class="bi bi-star-fill text-warning"></i> 4.8</span>
+                </div>
+                <h6 class="card-title fw-bold">
+                  Visual Content & Storytelling
+                </h6>
+                <p class="card-text text-secondary small">
+                  Create compelling visual content and build a consistent brand
+                  storytelling workflow.
+                </p>
+                <span class="small"><i class="bi bi-clock"></i> 4 weeks</span>
+                <span class="small ms-3"
+                  ><i class="bi bi-play-circle"></i> 18 lessons</span
+                >
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3 pt-2 border-top"
+                >
+                  <h6>$ 59</h6>
+                  <button
+                    class="btn btn-sm btn-primary rounded-pill fw-bold px-4"
+                  >
+                    View course <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom of Explore Courses section -->
+
+    <section id="explore-courses-section">
+      <div class="container p-md-5">
+        <div class="row rounded-3 bg-light py-4 px-4">
+          <div class="d-flex justify-content-between align-items-center">
+            <h3>Not sure where to start?</h3>
+            <a href="" class="btn btn-sm btn-primary rounded-pill"
+              >Talk to our team</a
+            >
+          </div>
+          <p class="small">
+            Tell us what you're aiming for and we'll help you choose a practical
+            learning path.
+          </p>
+        </div>
+      </div>
+    </section>
     <!-- Footer section -->
 
     <footer id="footer-section">
