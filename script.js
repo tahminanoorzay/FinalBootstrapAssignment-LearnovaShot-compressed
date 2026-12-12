@@ -7,7 +7,7 @@ function showAlert() {
 
   setTimeout(function () {
     window.location.href = "index.html";
-  }, 1000);
+  }, 3000);
 }
 
 // Show Success Massege of Request reset link

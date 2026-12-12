@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log In</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg border-bottom py-3">
+      <div class="container px-md-5">
+        <!-- Navbar Logo: Left -->
+
+        <div>
+          <a class="navbar-brand fw-bold" href="#"
+            ><span class="bg-primary text-white p-2 py-1 rounded-3"
+              ><i class="bi bi-layers-half"></i
+            ></span>
+            learnova.</a
+          >
+        </div>
+
+        <!-- Toggle Button -->
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Collapse -->
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <div
+            class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-lg-between w-100"
+          >
+            <!-- Center: Links -->
+
+            <ul class="navbar-nav fw-bold small mx-auto">
+              <li class="nav-item">
+                <a class="nav-link text-primary" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Explore courses</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pricing.html">Pricing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+
+            <!-- Right: Buttons -->
+
+            <div
+              class="d-flex align-items-center justify-content-between mt-3 mt-lg-0"
+            >
+              <a
+                class="fw-bold text-secondary loginBtn me-3 text-decoration-none"
+                href="login.html"
+                >Log in</a
+              >
+              <button class="btn btn-sm btn-primary rounded-pill fw-bold px-4">
+                <a
+                  href="getStarted.html"
+                  class="text-white text-decoration-none"
+                  >Get Started</a
+                >
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="text-center m-4">
+      <a class="navbar-brand fw-bold" href="#"
+        ><span class="bg-primary text-white p-2 py-1 rounded-3"
+          ><i class="bi bi-layers-half"></i
+        ></span>
+        learnova</a
+      >
+    </div>
+
+    <!-- Login Form -->
+    <div class="container w-50 py-2">
+      <form action="" class="form-control p-4 mb-4 rounded-4">
+        <div class="row">
+          <span
+            class="text-uppercase text-center fw-bold text-primary small-texts-cards"
+          >
+            START YOUR LEARNING JOURNEY</span
+          >
+          <h1 class="text-center">Create your account</h1>
+          <p class="text-secondary text-center">
+            A few details and you're ready to get started.
+          </p>
+        </div>
+        <div class="row">
+          <div class="col-md-6">
+            <label for="name" class="form-label mt-3">First Name</label>
+            <input
+              type="text"
+              id="name"
+              class="form-control"
+              placeholder="First Name"
+            />
+          </div>
+          <div class="col-md-6">
+            <label for="last" class="form-label mt-3">Last Name</label>
+            <input
+              type="text"
+              id="last"
+              class="form-control"
+              placeholder="Last Name"
+            />
+          </div>
+          <div class="col-md-12">
+            <label for="email" class="form-label mt-3">Email address</label>
+            <input
+              type="email"
+              id="loginEmail"
+              class="form-control"
+              placeholder="you@example.com"
+            />
+          </div>
+          <div class="col-md-12">
+            <label for="topic" class="form-label mt-3"
+              >What would you like to learn?</label
+            >
+            <select name="topic" id="topic" class="form-select">
+              <option value="defult">Choose your main interest</option>
+              <option value="">Development</option>
+              <option value="">Business</option>
+              <option value="">Design</option>
+              <option value="">Career development</option>
+            </select>
+          </div>
+          <div class="col-md-12">
+            <div class="d-flex justify-content-between">
+              <label for="password" class="form-label mt-3"
+                >Create password</label
+              >
+            </div>
+            <div class="input-group">
+              <input
+                type="password"
+                id="password"
+                class="form-control"
+                placeholder="At least 8 characters"
+              />
+              <span class="input-group-text"><i class="bi bi-eye"></i></span>
+            </div>
+            <p class="form-text">
+              Use at least 8 characters. Never reuse a password from another
+              site.
+            </p>
+            <div class="d-flex justify-content-between mt-3">
+              <div class="form-check">
+                <input
+                  type="checkbox"
+                  name="Agree Lable"
+                  id="agreeLable"
+                  class="form-check-input"
+                />
+                <label for="agreeLable" class="form-check-label small"
+                  >I agree to the <a href="" class="">Terms of Service</a> and
+                  Privacy Policy.</label
+                >
+              </div>
+            </div>
+            <div class="">
+              <button
+                type="button"
+                class="btn btn-primary w-100 fs-5 fw-bold rounded-pill"
+                onclick="showAlert()"
+              >
+                Create free account <i class="bi bi-arrow-right"></i>
+              </button>
+              <div
+                id="successAlert"
+                class="alert alert-success py-2 my-2 text-success d-none"
+              >
+                Demo profile created. Taking you to your learner space ...
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-3 mt-3 mb-3">
+              <hr class="flex-grow-1" />
+              <div class="small text-secondary">Already have an account?</div>
+              <hr class="flex-grow-1" />
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- Footer section -->
+
+    <footer id="footer-section">
+      <div class="container p-md-5">
+        <div class="row">
+          <div class="col-md-4">
+            <div>
+              <div>
+                <a class="navbar-brand fw-bold text-white" href="#"
+                  ><span class="bg-primary text-white p-2 py-1 rounded-3"
+                    ><i class="bi bi-layers-half"></i
+                  ></span>
+                  learnova.</a
+                >
+              </div>
+              <p class="text-secondary small py-2">
+                Practical online learning for people building what comes next.
+                Learn at your pace, with a clear path forward.
+              </p>
+              <div class="text-white">
+                <i class="bi bi-linkedin"></i>
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-youtube"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2">
+            <ul class="list-unstyled small">
+              <li class="link-light fw-bold">Explore</li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary"
+                  >All courses</a
+                >
+              </li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary"
+                  >Membership</a
+                >
+              </li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary"
+                  >Our story</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-2">
+            <ul class="list-unstyled small">
+              <li class="link-light fw-bold">Support</li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary"
+                  >Contact us</a
+                >
+              </li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary">FAQs</a>
+              </li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary"
+                  >My account</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6 class="text-light fw-bold small">
+              Get learning notes in your inbox
+            </h6>
+            <p class="text-secondary small">
+              Monthly ideas, new courses and practical resources.
+            </p>
+            <div class="input-group input-group-sm w-100">
+              <input
+                type="email"
+                name="email"
+                id="subscribeEmail"
+                placeholder="you@example.corh"
+                class="form-control"
+                required
+              />
+              <span class="bg-warning align-content-center input-group-text"
+                >Subscribe</span
+              >
+            </div>
+          </div>
+          <div
+            class="d-flex justify-content-between mt-3 pt-3 border-top border-secondary"
+          >
+            <p class="text-secondary small">
+              © 2026 Learnova Learning, Inc. All rights reserved.
+            </p>
+            <div>
+              <span
+                ><a href="#" class="text-decoration-none text-secondary small"
+                  >Privacy</a
+                ></span
+              >
+              <span
+                ><a href="#" class="text-decoration-none text-secondary small">
+                  . Terms</a
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
