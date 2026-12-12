@@ -121,3 +121,9 @@
 #top-section-pricing .card2 {
   background-color: #1b2a4d;
 }
+
+/* Dashbord Page */
+.dashbord-note {
+  border: 1px dashed rgb(231, 227, 227);
+  background-color: #f1f3f5;
+}
