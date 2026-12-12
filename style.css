@@ -127,3 +127,14 @@
   border: 1px dashed rgb(231, 227, 227);
   background-color: #f1f3f5;
 }
+
+/* Front End Page */
+.nav-tabs .nav-link {
+  color: var(--bs-secondary-color);
+  background-color: transparent;
+}
+
+.nav-tabs .nav-link.active {
+  color: white;
+  background-color: var(--bs-primary);
+}
