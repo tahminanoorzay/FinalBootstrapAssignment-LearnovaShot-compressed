@@ -6,7 +6,7 @@ function showAlert() {
   alertBox.classList.remove("d-none");
 
   setTimeout(function () {
-    window.location.href = "index.html";
+    window.location.href = "dashboard.html";
   }, 3000);
 }
 

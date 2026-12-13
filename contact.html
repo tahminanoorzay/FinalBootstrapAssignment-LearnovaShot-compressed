@@ -170,17 +170,32 @@
                 <div class="row">
                   <div class="col-md-6">
                     <label for="name" class="form-label">First name *</label>
-                    <input type="text" id="name" class="form-control" />
+                    <input
+                      type="text"
+                      id="name"
+                      class="form-control"
+                      required
+                    />
                   </div>
                   <div class="col-md-6">
                     <label for="last" class="form-label">Last name *</label>
-                    <input type="text" id="last" class="form-control" />
+                    <input
+                      type="text"
+                      id="last"
+                      class="form-control"
+                      required
+                    />
                   </div>
                   <div class="col-md-12">
                     <label for="email" class="form-label mt-3"
                       >Email address *</label
                     >
-                    <input type="email" id="email" class="form-control" />
+                    <input
+                      type="email"
+                      id="email"
+                      class="form-control"
+                      required
+                    />
                   </div>
                   <div class="col-md-12">
                     <label for="topic" class="form-label mt-3">Topic</label>
@@ -205,13 +220,13 @@
                       rows="5"
                       class="form-control mt-3"
                       placeholder="Write your message here ..."
+                      required
                     ></textarea>
-                    <button class="btn btn-primary rounded-pill px-4 mt-3">
-                      <a
-                        href="#"
-                        class="text-white text-decoration-none fw-bold"
-                        >Send message</a
-                      >
+                    <button
+                      type="submit"
+                      class="btn btn-primary rounded-pill px-4 mt-3 fw-bold"
+                    >
+                      Send message <i class="bi bi-send"></i>
                     </button>
                   </div>
                 </div>
