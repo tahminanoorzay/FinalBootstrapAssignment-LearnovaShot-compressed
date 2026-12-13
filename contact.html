@@ -239,11 +239,11 @@
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingOne">
               <button
-                class="accordion-button"
+                class="accordion-button collapsed"
                 type="button"
                 data-bs-toggle="collapse"
                 data-bs-target="#collapseOne"
-                aria-expanded="true"
+                aria-expanded="false"
                 aria-controls="collapseOne"
               >
                 Are courses self-paced?
@@ -252,7 +252,7 @@
             <div
               id="collapseOne"
               class="accordion-collapse collapse"
-              aria-labelledby="heading"
+              aria-labelledby="headingOne"
               data-bs-parent="#accordion"
             >
               <div class="accordion-body">
@@ -263,19 +263,16 @@
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- Question 2 -->
-
-        <div class="accordion bg-light" id="accordion">
+          <!-- Question 2 -->
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingTwo">
               <button
-                class="accordion-button"
+                class="accordion-button collapsed"
                 type="button"
                 data-bs-toggle="collapse"
                 data-bs-target="#collapseTwo"
-                aria-expanded="true"
+                aria-expanded="false"
                 aria-controls="collapseTwo"
               >
                 Do I need prior experience?
@@ -284,7 +281,7 @@
             <div
               id="collapseTwo"
               class="accordion-collapse collapse"
-              aria-labelledby="heading"
+              aria-labelledby="headingTwo"
               data-bs-parent="#accordion"
             >
               <div class="accordion-body">
@@ -297,19 +294,16 @@
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- Question 3 -->
-
-        <div class="accordion bg-light" id="accordion">
+          <!-- Question 3 -->
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingThree">
               <button
-                class="accordion-button"
+                class="accordion-button collapsed"
                 type="button"
                 data-bs-toggle="collapse"
                 data-bs-target="#collapseThree"
-                aria-expanded="true"
+                aria-expanded="false"
                 aria-controls="collapseThree"
               >
                 How do I access my courses?
@@ -318,7 +312,7 @@
             <div
               id="collapseThree"
               class="accordion-collapse collapse"
-              aria-labelledby="heading"
+              aria-labelledby="headingThree"
               data-bs-parent="#accordion"
             >
               <div class="accordion-body">
@@ -354,10 +348,11 @@
                 Practical online learning for people building what comes next.
                 Learn at your pace, with a clear path forward.
               </p>
-              <div class="text-white">
-                <i class="bi bi-linkedin"></i>
-                <i class="bi bi-instagram"></i>
-                <i class="bi bi-youtube"></i>
+              <div class="text-white d-flex gap-2">
+                <a href="" class="text-white"><i class="bi bi-linkedin"></i></a
+                ><a href="" class="text-white"
+                  ><i class="bi bi-instagram"></i></a
+                ><a href="" class="text-white"><i class="bi bi-youtube"></i></a>
               </div>
             </div>
           </div>
@@ -365,17 +360,21 @@
             <ul class="list-unstyled small">
               <li class="link-light fw-bold">Explore</li>
               <li class="text-secondary">
-                <a href="#" class="text-decoration-none text-secondary"
+                <a
+                  href="exploreCourses.html"
+                  class="text-decoration-none text-secondary"
                   >All courses</a
                 >
               </li>
               <li class="text-secondary">
-                <a href="#" class="text-decoration-none text-secondary"
+                <a
+                  href="contact.html"
+                  class="text-decoration-none text-secondary"
                   >Membership</a
                 >
               </li>
               <li class="text-secondary">
-                <a href="#" class="text-decoration-none text-secondary"
+                <a href="about.html" class="text-decoration-none text-secondary"
                   >Our story</a
                 >
               </li>
@@ -385,15 +384,23 @@
             <ul class="list-unstyled small">
               <li class="link-light fw-bold">Support</li>
               <li class="text-secondary">
-                <a href="#" class="text-decoration-none text-secondary"
+                <a
+                  href="contact.html"
+                  class="text-decoration-none text-secondary"
                   >Contact us</a
                 >
               </li>
               <li class="text-secondary">
-                <a href="#" class="text-decoration-none text-secondary">FAQs</a>
+                <a
+                  href="contact.html"
+                  class="text-decoration-none text-secondary"
+                  >FAQs</a
+                >
               </li>
               <li class="text-secondary">
-                <a href="#" class="text-decoration-none text-secondary"
+                <a
+                  href="dashboard.html"
+                  class="text-decoration-none text-secondary"
                   >My account</a
                 >
               </li>
@@ -406,7 +413,7 @@
             <p class="text-secondary small">
               Monthly ideas, new courses and practical resources.
             </p>
-            <div class="input-group input-group-sm w-100">
+            <form action="#" class="input-group input-group-sm w-100">
               <input
                 type="email"
                 name="email"
@@ -416,9 +423,9 @@
                 required
               />
               <span class="bg-warning align-content-center input-group-text"
-                >Subscribe</span
+                ><button type="submit" class="btn p-0">Subscribe</button></span
               >
-            </div>
+            </form>
           </div>
           <div
             class="d-flex justify-content-between mt-3 pt-3 border-top border-secondary"
