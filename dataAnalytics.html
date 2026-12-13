@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log In</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg border-bottom py-3">
+      <div class="container px-md-5">
+        <!-- Navbar Logo: Left -->
+
+        <div>
+          <a class="navbar-brand fw-bold" href="#"
+            ><span class="bg-primary text-white p-2 py-1 rounded-3"
+              ><i class="bi bi-layers-half"></i
+            ></span>
+            learnova.</a
+          >
+        </div>
+
+        <!-- Toggle Button -->
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Collapse -->
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <div
+            class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-lg-between w-100"
+          >
+            <!-- Center: Links -->
+
+            <ul class="navbar-nav fw-bold small mx-auto">
+              <li class="nav-item">
+                <a class="nav-link text-primary" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="exploreCourses.html"
+                  >Explore courses</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pricing.html">Pricing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+
+            <!-- Right: Buttons -->
+
+            <div
+              class="d-flex align-items-center justify-content-between mt-3 mt-lg-0"
+            >
+              <a
+                class="fw-bold text-secondary loginBtn me-3 text-decoration-none"
+                href="login.html"
+                >Log in</a
+              >
+              <button class="btn btn-sm btn-primary rounded-pill fw-bold px-4">
+                <a
+                  href="getStarted.html"
+                  class="text-white text-decoration-none"
+                  >Get Started</a
+                >
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <nav aria-label="breadcrumb">
+      <div class="container px-md-5 pt-md-5">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a href="index.html" class="text-decoration-none">Home</a>
+          </li>
+          <li class="breadcrumb-item">
+            <a href="exploreCourses.html" class="text-decoration-none"
+              >Courses</a
+            >
+          </li>
+          <li class="breadcrumb-item active" aria-current="page">
+            Data Analytics with Excel & Power BI
+          </li>
+        </ol>
+      </div>
+    </nav>
+    <!-- Hero section frontEnd -->
+
+    <section class="hero-section-frontEnd">
+      <div class="container px-md-5">
+        <div class="row">
+          <div class="col-md-8">
+            <div class="col-auto">
+              <p class="badge bg-primary-subtle text-primary d-inline-block">
+                BUSINESS
+              </p>
+            </div>
+            <div>
+              <h1>Data Analytics with Excel & Power BI</h1>
+              <p class="">
+                Learn to clean, analyze and visualize data to communicate
+                insights with confidence.
+              </p>
+              <div>
+                <span class="small">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <strong>4.8</strong> course rating
+                </span>
+                <span class="small ms-3"
+                  ><i class="bi bi-clock"></i> 6 weeks</span
+                >
+                <span class="small ms-3"
+                  ><i class="bi bi-play-circle"></i> Beginner friendly</span
+                >
+              </div>
+              <img
+                src="/Images/Data Analytics.avif"
+                alt=""
+                class="rounded-4 my-4 w-100 object-fit-cover"
+                height="350px"
+              />
+
+              <!-- Tabs -->
+
+              <ul class="nav nav-pills gap-2" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link active rounded-pill"
+                    data-bs-toggle="tab"
+                    data-bs-target="#overview"
+                    type="button"
+                    role="tab"
+                  >
+                    Overview
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link rounded-pill"
+                    data-bs-toggle="tab"
+                    data-bs-target="#curriculum"
+                    type="button"
+                    role="tab"
+                  >
+                    Curriculum
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link rounded-pill"
+                    data-bs-toggle="tab"
+                    data-bs-target="#instructor"
+                    type="button"
+                    role="tab"
+                  >
+                    Instructor
+                  </button>
+                </li>
+              </ul>
+
+              <!-- Tabs Content -->
+              <!-- overview Tab -->
+
+              <div class="tab-content">
+                <div
+                  class="tab-pane fade show active py-3"
+                  id="overview"
+                  role="tabpanel"
+                >
+                  <h2>What you'll learn</h2>
+                  <div class="d-flex">
+                    <div class="col-md-6">
+                      <ul class="list-unstyled small lh-lg mt-4">
+                        <li class="">
+                          <i class="bi bi-check-circle-fill text-success"></i>
+                          Understand the core concepts and workflow
+                        </li>
+                        <li class="">
+                          <i class="bi bi-check-circle-fill text-success"></i>
+                          Build practical, portfolio-ready work
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="col-md-6">
+                      <ul class="list-unstyled small lh-lg mt-4">
+                        <li class="">
+                          <i class="bi bi-check-circle-fill text-success"></i>
+                          Understand the core concepts and workflow
+                        </li>
+                        <li class="">
+                          <i class="bi bi-check-circle-fill text-success"></i>
+                          Build practical, portfolio-ready work
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div>
+                    <h2>About this course</h2>
+                    <p class="small text-secondary">
+                      Build responsive websites from the ground up using HTML,
+                      CSS, JavaScript and Bootstrap. Finish with a polished
+                      portfolio project. The learning experience combines clear
+                      explanations, guided practice and a final project. You can
+                      revisit the material whenever you need a refresher.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Curriculum Tab -->
+
+                <div class="tab-pane fade py-3" id="curriculum" role="tabpanel">
+                  <h2>Course curriculum</h2>
+                  <!-- Question 1 -->
+                  <div class="accordion bg-light mt-3" id="accordion">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingOne">
+                        <button
+                          class="accordion-button fw-bold position-relative"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#collapseOne"
+                          aria-expanded="true"
+                          aria-controls="collapseOne"
+                        >
+                          Module 1- Foundations
+                          <span
+                            class="position-absolute top-50 start-50 translate-middle"
+                            >6 lessons</span
+                          >
+                        </button>
+                      </h2>
+                      <div
+                        id="collapseOne"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="heading"
+                        data-bs-parent="#accordion"
+                      >
+                        <div class="accordion-body">
+                          <div class="d-flex justify-content-between">
+                            <p>
+                              <i class="bi bi-play-circle text-primary"></i>
+                              Getting started and learning goals
+                            </p>
+                            <p>08:30</p>
+                          </div>
+                          <div class="d-flex justify-content-between">
+                            <p>
+                              <i class="bi bi-play-circle text-primary"></i>
+                              Tools and workflow
+                            </p>
+                            <p>12:10</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Question 2 -->
+
+                  <div class="accordion bg-light" id="accordion">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingTwo">
+                        <button
+                          class="accordion-button fw-bold position-relative"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#collapseTwo"
+                          aria-expanded="true"
+                          aria-controls="collapseTwo"
+                        >
+                          Module 2 - Core skills
+                          <span
+                            class="position-absolute top-50 start-50 translate-middle"
+                            >8 lessons</span
+                          >
+                        </button>
+                      </h2>
+                      <div
+                        id="collapseTwo"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="heading"
+                        data-bs-parent="#accordion"
+                      >
+                        <div class="accordion-body">
+                          <p>
+                            Lorem ipsum dolor sit, amet consectetur adipisicing
+                            elit. Sed earum quisquam eos nostrum ratione
+                            architecto similique illum dicta odit necessitatibus
+                            molestias, eius maiores, dolore neque? Sint at esse
+                            accusamus eaque!
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Question 3 -->
+
+                  <div class="accordion bg-light" id="accordion">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingThree">
+                        <button
+                          class="accordion-button fw-bold position-relative"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#collapseThree"
+                          aria-expanded="true"
+                          aria-controls="collapseThree"
+                        >
+                          Module 3 - Applied project
+                          <span
+                            class="position-absolute top-50 start-50 translate-middle"
+                            >4 lessons</span
+                          >
+                        </button>
+                      </h2>
+                      <div
+                        id="collapseThree"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="heading"
+                        data-bs-parent="#accordion"
+                      >
+                        <div class="accordion-body">
+                          <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Laudantium modi est, pariatur officiis saepe
+                            voluptatum, praesentium minus sapiente eos
+                            perspiciatis adipisci dicta voluptatem ad temporibus
+                            nobis. Earum, aperiam culpa? Quasi?
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Instructor Tab -->
+
+                <div class="tab-pane fade py-3" id="instructor" role="tabpanel">
+                  <div class="d-flex align-items-center my-4">
+                    <img
+                      src="/Images/prof1.jpeg"
+                      alt=""
+                      class="rounded-circle border border-2 border-white object-fit-cover"
+                      width="80"
+                      height="80"
+                    />
+                    <div class="d-flex flex-column justify-content-center ms-2">
+                      <h6 class="fw-bold m-0">Alex Morgan</h6>
+                      <p class="text-secondary m-0">
+                        Senior instructor . 10+ years of industry experience
+                      </p>
+                    </div>
+                  </div>
+                  <p class="small text-secondary">
+                    Alex focuses on making complex ideas practical and
+                    approachable, with an emphasis on building confidence
+                    through hands-on learning.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Card -->
+          <div class="col-md-4">
+            <div class="card sticky-top mb-4">
+              <div class="card-body">
+                <strong class="fs-1">$79</strong>
+                <span class="text-decoration-line-through text-secondary"
+                  >$119</span
+                ><span class="badge bg-success-subtle text-success ms-2"
+                  >Limited offer</span
+                >
+                <p class="small text-secondary">
+                  One-time payment . Lifetime access
+                </p>
+                <a
+                  href="login.html"
+                  class="text-decoration-none text-white btn btn-primary rounded-pill w-100 fw-bold"
+                  >Enroll now <i class="bi bi-arrow-right"></i
+                ></a>
+                <p class="small text-secondary text-center py-2 border-bottom">
+                  30-day learning satisfaction guarantee
+                </p>
+                <h6 class="fw-bold">This course includes</h6>
+                <p class="small text-secondary">
+                  <i class="bi bi-play-btn text-primary"></i> 26 lessons
+                </p>
+                <p class="small text-secondary">
+                  <i class="bi bi-kanban text-primary"></i> 2 practical projects
+                </p>
+                <p class="small text-secondary">
+                  <i class="bi bi-phone text-primary"></i>
+                  Access on mobile and desktop
+                </p>
+                <p class="small text-secondary">
+                  <i class="bi bi-award text-primary"></i>
+                  Certificate of completion
+                </p>
+                <p class="small text-secondary">
+                  <i class="bi bi-infinity text-primary"></i> Lifetime access
+                </p>
+                <!-- questions dropdown -->
+                <div class="dropdown">
+                  <a
+                    href="#"
+                    class="btn btn-secondary dropdown-toggle w-100 mx-auto"
+                    role="button"
+                    id="dropdownQuestions"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Have a question?
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="dropdownQuestions">
+                    <li class="dropdown-item">
+                      <a href="" class="text-decoration-none text-dark"
+                        >Contact learner support</a
+                      >
+                    </li>
+                    <li class="dropdown-item">
+                      <a href="" class="text-decoration-none text-dark"
+                        >View membership plans</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer section -->
+
+    <footer id="footer-section">
+      <div class="container p-md-5">
+        <div class="row">
+          <div class="col-md-4">
+            <div>
+              <div>
+                <a class="navbar-brand fw-bold text-white" href="#"
+                  ><span class="bg-primary text-white p-2 py-1 rounded-3"
+                    ><i class="bi bi-layers-half"></i
+                  ></span>
+                  learnova.</a
+                >
+              </div>
+              <p class="text-secondary small py-2">
+                Practical online learning for people building what comes next.
+                Learn at your pace, with a clear path forward.
+              </p>
+              <div class="text-white">
+                <i class="bi bi-linkedin"></i>
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-youtube"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2">
+            <ul class="list-unstyled small">
+              <li class="link-light fw-bold">Explore</li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary"
+                  >All courses</a
+                >
+              </li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary"
+                  >Membership</a
+                >
+              </li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary"
+                  >Our story</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-2">
+            <ul class="list-unstyled small">
+              <li class="link-light fw-bold">Support</li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary"
+                  >Contact us</a
+                >
+              </li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary">FAQs</a>
+              </li>
+              <li class="text-secondary">
+                <a href="#" class="text-decoration-none text-secondary"
+                  >My account</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6 class="text-light fw-bold small">
+              Get learning notes in your inbox
+            </h6>
+            <p class="text-secondary small">
+              Monthly ideas, new courses and practical resources.
+            </p>
+            <div class="input-group input-group-sm w-100">
+              <input
+                type="email"
+                name="email"
+                id="subscribeEmail"
+                placeholder="you@example.corh"
+                class="form-control"
+                required
+              />
+              <span class="bg-warning align-content-center input-group-text"
+                >Subscribe</span
+              >
+            </div>
+          </div>
+          <div
+            class="d-flex justify-content-between mt-3 pt-3 border-top border-secondary"
+          >
+            <p class="text-secondary small">
+              © 2026 Learnova Learning, Inc. All rights reserved.
+            </p>
+            <div>
+              <span
+                ><a href="#" class="text-decoration-none text-secondary small"
+                  >Privacy</a
+                ></span
+              >
+              <span
+                ><a href="#" class="text-decoration-none text-secondary small">
+                  . Terms</a
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
