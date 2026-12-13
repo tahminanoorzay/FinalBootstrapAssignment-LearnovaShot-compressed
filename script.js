@@ -50,3 +50,56 @@ function getName() {
 
 // Run Function
 getName();
+
+// Search bar section
+
+const searchInput = document.querySelector("#searchInput");
+
+const courseCards = document.querySelectorAll(
+  "#cards-section .row > .col-md-4",
+);
+
+// categories section
+const categoryFilter = document.querySelector("#categoryFilter");
+
+// Filter Courses Function
+function filterCourses() {
+  const searchValue = searchInput.value.trim().toLowerCase();
+  const selectedCategory = categoryFilter.value;
+
+  courseCards.forEach((card) => {
+    const cardText = card.textContent.toLowerCase();
+
+    const category = card
+      .querySelector(".categories")
+      .textContent.trim()
+      .toLowerCase();
+
+    const matchesSearch = cardText.includes(searchValue);
+
+    const matchesCategory =
+      selectedCategory === "all" || category === selectedCategory;
+
+    if (matchesSearch && matchesCategory) {
+      card.style.display = "";
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
+
+// Search Event
+if (searchInput) {
+  searchInput.addEventListener("input", filterCourses);
+}
+
+// Category Event
+if (categoryFilter) {
+  categoryFilter.addEventListener("change", filterCourses);
+}
+
+// Sort section
+
+// learning available section
+
+//  Clear filters section
