@@ -14,7 +14,7 @@
     />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body class="bg-light">
+  <body>
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg border-bottom py-3">
       <div class="container px-md-5">
@@ -92,27 +92,29 @@
       </div>
     </nav>
 
+    <nav aria-label="breadcrumb">
+      <div class="container px-md-5 pt-md-5">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a href="index.html" class="text-decoration-none">Home</a>
+          </li>
+          <li class="breadcrumb-item">
+            <a href="exploreCourses.html" class="text-decoration-none"
+              >Courses</a
+            >
+          </li>
+          <li class="breadcrumb-item active" aria-current="page">
+            Complete Front-End Development
+          </li>
+        </ol>
+      </div>
+    </nav>
     <!-- Hero section frontEnd -->
 
     <section class="hero-section-frontEnd">
-      <div class="container p-md-5">
+      <div class="container px-md-5">
         <div class="row">
           <div class="col-md-8">
-            <nav aria-label="breadcrumb">
-              <ol class="breadcrumb">
-                <li class="breadcrumb-item">
-                  <a href="index.html" class="text-decoration-none">Home</a>
-                </li>
-                <li class="breadcrumb-item">
-                  <a href="exploreCourses.html" class="text-decoration-none"
-                    >Courses</a
-                  >
-                </li>
-                <li class="breadcrumb-item active" aria-current="page">
-                  Complete Front-End Development
-                </li>
-              </ol>
-            </nav>
             <div class="col-auto">
               <p class="badge bg-primary-subtle text-primary d-inline-block">
                 Development
@@ -384,7 +386,74 @@
               </div>
             </div>
           </div>
-          <div class="col-md-4"></div>
+
+          <!-- Right Card -->
+          <div class="col-md-4">
+            <div class="card sticky-top mb-4">
+              <div class="card-body">
+                <strong class="fs-1">$89</strong>
+                <span class="text-decoration-line-through text-secondary"
+                  >$129</span
+                ><span class="badge bg-success-subtle text-success ms-2"
+                  >Limited offer</span
+                >
+                <p class="small text-secondary">
+                  One-time payment . Lifetime access
+                </p>
+                <a
+                  href="login.html"
+                  class="text-decoration-none text-white btn btn-primary rounded-pill w-100 fw-bold"
+                  >Enroll now <i class="bi bi-arrow-right"></i
+                ></a>
+                <p class="small text-secondary text-center py-2 border-bottom">
+                  30-day learning satisfaction guarantee
+                </p>
+                <h6 class="fw-bold">This course includes</h6>
+                <p class="small text-secondary">
+                  <i class="bi bi-play-btn text-primary"></i> 32 lessons
+                </p>
+                <p class="small text-secondary">
+                  <i class="bi bi-kanban text-primary"></i> 3 practical projects
+                </p>
+                <p class="small text-secondary">
+                  <i class="bi bi-phone text-primary"></i>
+                  Access on mobile and desktop
+                </p>
+                <p class="small text-secondary">
+                  <i class="bi bi-award text-primary"></i>
+                  Certificate of completion
+                </p>
+                <p class="small text-secondary">
+                  <i class="bi bi-infinity text-primary"></i> Lifetime access
+                </p>
+                <!-- questions dropdown -->
+                <div class="dropdown">
+                  <a
+                    href="#"
+                    class="btn btn-secondary dropdown-toggle w-100 mx-auto"
+                    role="button"
+                    id="dropdownQuestions"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Have a question?
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="dropdownQuestions">
+                    <li class="dropdown-item">
+                      <a href="" class="text-decoration-none text-dark"
+                        >Contact learner support</a
+                      >
+                    </li>
+                    <li class="dropdown-item">
+                      <a href="" class="text-decoration-none text-dark"
+                        >View membership plans</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
