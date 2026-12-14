@@ -118,9 +118,10 @@
             <label for="email" class="form-label mt-3">Email address</label>
             <input
               type="email"
-              id="loginEmail"
+              id="email"
               class="form-control"
               placeholder="you@example.com"
+              required
             />
           </div>
           <div class="col-md-12">
@@ -133,7 +134,7 @@
                   href="#"
                   class="text-decoration-none"
                   data-bs-toggle="modal"
-                  data-bs-target="#forgotPasswordModal"
+                  data-bs-target="#forgotPasswordLabel"
                   >Forgot Password?</a
                 >
               </p>
@@ -145,6 +146,7 @@
                 id="password"
                 class="form-control"
                 placeholder="Enter your password"
+                required
               />
               <span class="input-group-text"><i class="bi bi-eye"></i></span>
             </div>
@@ -157,6 +159,7 @@
                   name="checkLable"
                   id="checkLable"
                   class="form-check-input"
+                  required
                 />
                 <label for="checkLable" class="form-check-label"
                   >Remember me</label
@@ -334,8 +337,8 @@
     <div
       class="modal fade"
       tabindex="-1"
-      id="forgotPasswordModal"
-      aria-labelledby="forgotPasswordLable"
+      id="forgotPasswordLabel"
+      aria-labelledby="forgotPasswordLabel"
       aria-hidden="true"
     >
       <div class="modal-dialog modal-dialog-centered">
@@ -369,10 +372,12 @@
               id="resetEmail"
               placeholder="you@example.com"
               class="form-control"
+              required
             />
           </div>
           <div class="modal-footer border-0 flex-column align-items-start">
             <button
+              type="button"
               class="btn btn-primary w-100 mx-auto rounded-pill"
               onclick="showMess()"
             >

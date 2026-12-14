@@ -56,9 +56,7 @@ getName();
 const searchInput = document.querySelector("#searchInput");
 const courseCount = document.querySelector("#courseCount");
 
-const courseCards = document.querySelectorAll(
-  "#cards-section .row > .col-md-4",
-);
+const courseCards = document.querySelectorAll("#coursesContainer > .col-12");
 
 // Category Section
 
@@ -66,7 +64,7 @@ const categoryFilter = document.querySelector("#categoryFilter");
 
 // Sort Section
 
-const sortFilter = document.querySelector("#topic");
+const sortFilter = document.querySelector("#sortBy");
 
 // Save Original Order
 
@@ -160,7 +158,7 @@ if (sortFilter) {
 
     // Update Cards Order
 
-    const cardsContainer = document.querySelector("#cards-section .row");
+    const cardsContainer = document.querySelector("#coursesContainer");
 
     cards.forEach((card) => {
       cardsContainer.appendChild(card);
@@ -185,7 +183,7 @@ if (clearFilters) {
     originalCards.forEach((card) => {
       card.style.display = "";
 
-      document.querySelector("#cards-section .row").appendChild(card);
+      document.querySelector("#coursesContainer").appendChild(card);
     });
 
     // Update Course Count

@@ -119,6 +119,7 @@
               id="get-name"
               class="form-control"
               placeholder="First Name"
+              required
             />
           </div>
           <div class="col-12 col-sm-6">
@@ -128,6 +129,7 @@
               id="last"
               class="form-control"
               placeholder="Last Name"
+              required
             />
           </div>
           <div class="col-md-12">
@@ -137,6 +139,7 @@
               id="loginEmail"
               class="form-control"
               placeholder="you@example.com"
+              required
             />
           </div>
           <div class="col-md-12">
@@ -144,11 +147,11 @@
               >What would you like to learn?</label
             >
             <select name="topic" id="topic" class="form-select">
-              <option value="defult">Choose your main interest</option>
-              <option value="">Development</option>
-              <option value="">Business</option>
-              <option value="">Design</option>
-              <option value="">Career development</option>
+              <option value="default">Choose your main interest</option>
+              <option value="development">Development</option>
+              <option value="business">Business</option>
+              <option value="design">Design</option>
+              <option value="career-development">Career development</option>
             </select>
           </div>
           <div class="col-md-12">
@@ -163,6 +166,7 @@
                 id="password"
                 class="form-control"
                 placeholder="At least 8 characters"
+                required
               />
               <span class="input-group-text"><i class="bi bi-eye"></i></span>
             </div>
@@ -177,6 +181,7 @@
                   name="Agree Lable"
                   id="agreeLable"
                   class="form-check-input"
+                  required
                 />
                 <label for="agreeLable" class="form-check-label small"
                   >I agree to the <a href="" class="">Terms of Service</a> and
