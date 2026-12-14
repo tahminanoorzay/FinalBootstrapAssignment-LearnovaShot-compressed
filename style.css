@@ -141,3 +141,11 @@
   color: white;
   background-color: var(--bs-primary);
 }
+
+/* Login Page */
+.login-container {
+  width: 100%;
+  max-width: 550px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
