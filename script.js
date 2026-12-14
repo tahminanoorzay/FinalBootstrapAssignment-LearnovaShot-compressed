@@ -10,14 +10,14 @@ function showAlert() {
   }, 3000);
 }
 
-// Show Success Massege of Request reset link
+// Show Success Message of Request reset link
 
 function showMess() {
   const successMess = document.getElementById("successMess");
   successMess.classList.remove("d-none");
 }
 
-// Show Success Alert of Create free account and go to dashboard page and show input name in dashbord page
+// Create Account
 
 function createAccount() {
   const alertBox = document.getElementById("successAlert");
@@ -51,19 +51,32 @@ function getName() {
 // Run Function
 getName();
 
-// Search bar section
+// Search Bar Section
 
 const searchInput = document.querySelector("#searchInput");
+const courseCount = document.querySelector("#courseCount");
 
 const courseCards = document.querySelectorAll(
   "#cards-section .row > .col-md-4",
 );
 
-// categories section
+// Category Section
+
 const categoryFilter = document.querySelector("#categoryFilter");
 
+// Sort Section
+
+const sortFilter = document.querySelector("#topic");
+
+// Save Original Order
+
+const originalCards = [...courseCards];
+
 // Filter Courses Function
+
 function filterCourses() {
+  if (!searchInput || !categoryFilter || !courseCount) return;
+
   const searchValue = searchInput.value.trim().toLowerCase();
   const selectedCategory = categoryFilter.value;
 
@@ -86,20 +99,97 @@ function filterCourses() {
       card.style.display = "none";
     }
   });
+
+  // Update Available Courses
+
+  const visibleCards = [...courseCards].filter(
+    (card) => card.style.display !== "none",
+  );
+
+  courseCount.textContent = `${visibleCards.length} learning paths available`;
 }
 
 // Search Event
+
 if (searchInput) {
   searchInput.addEventListener("input", filterCourses);
 }
 
 // Category Event
+
 if (categoryFilter) {
   categoryFilter.addEventListener("change", filterCourses);
 }
 
-// Sort section
+// Sort Section
 
-// learning available section
+if (sortFilter) {
+  sortFilter.addEventListener("change", function () {
+    const cards = [...courseCards];
 
-//  Clear filters section
+    // Sort by Name A to Z
+
+    if (sortFilter.value === "name") {
+      cards.sort((a, b) =>
+        a
+          .querySelector(".card-title")
+          .textContent.trim()
+          .localeCompare(b.querySelector(".card-title").textContent.trim()),
+      );
+    }
+
+    // Sort by Price Low to High
+
+    if (sortFilter.value === "price") {
+      cards.sort(
+        (a, b) =>
+          parseFloat(
+            a.querySelector(".course-price").textContent.replace("$", ""),
+          ) -
+          parseFloat(
+            b.querySelector(".course-price").textContent.replace("$", ""),
+          ),
+      );
+    }
+
+    // Recommended: Original Order
+
+    if (sortFilter.value === "default") {
+      cards.splice(0, cards.length, ...originalCards);
+    }
+
+    // Update Cards Order
+
+    const cardsContainer = document.querySelector("#cards-section .row");
+
+    cards.forEach((card) => {
+      cardsContainer.appendChild(card);
+    });
+  });
+}
+
+// Clear Filters Section
+
+const clearFilters = document.querySelector("#clearFilters");
+
+if (clearFilters) {
+  clearFilters.addEventListener("click", function (e) {
+    e.preventDefault();
+
+    searchInput.value = "";
+
+    categoryFilter.value = "all";
+
+    sortFilter.value = "default";
+
+    originalCards.forEach((card) => {
+      card.style.display = "";
+
+      document.querySelector("#cards-section .row").appendChild(card);
+    });
+
+    // Update Course Count
+
+    courseCount.textContent = `${courseCards.length} learning paths available`;
+  });
+}
